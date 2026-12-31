@@ -6,7 +6,7 @@ Permission is hereby granted, free of charge, to any person obtaining a copy of 
 
 The above copyright notice and this permission notice, including all conditions herein, shall be included in all copies or substantial portions of the Work.
 
-Permission to reproduce, extract, modify, or otherwise exercise rights in the Work, directly or indirectly, for the training, fine-tuning, distillation, or improvement of an artificial intelligence model is granted only on condition that the resulting model's complete trained weights, architecture, training and inference source code, and information sufficient to reproduce its training process are made publicly available under terms permitting use, study, modification, and redistribution for any purpose, no later than its first deployment or distribution, whether public or private.
+Permission to reproduce, extract, modify, or otherwise exercise rights in the Work, directly or indirectly, for the training, fine-tuning, distillation, or improvement of an artificial intelligence model is granted only on condition that the resulting model's complete trained weights, architecture, training and inference source code, and information sufficient to reproduce its training process are made publicly available under terms permitting use, study, modification, and redistribution for any purpose, no later than when the resulting model is first distributed or its functionality is first made available to third parties.
 
 No licensee may knowingly supply the Work for activities prohibited by this license. No sublicense shall grant rights in the Work exceeding those granted herein. Ordinary inference is not restricted by the AI training condition.
 
